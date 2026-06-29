@@ -1,0 +1,56 @@
+pandas==3.0.1
+openpyxl>=3.1.0
+fpdf2>=2.7.0
+python-docx>=1.1.0
+numpy==2.4.3
+pymongo==4.16.0
+psycopg2-binary==2.9.11
+SQLAlchemy==2.0.48
+python-dotenv==1.2.2
+plotly==6.6.0
+matplotlib==3.10.8
+seaborn==0.13.2
+pytest==9.0.2
+pytest-timeout==2.4.0
+
+# API Export
+fastapi>=0.111.0
+uvicorn>=0.29.0
+
+# Orchestration
+prefect>=2.19.0
+prefect-gitlab>=0.3.0
+
+# Documentation
+mkdocs-material==9.7.6
+
+# Notebooks
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# ─── WorkySafe NLP ────────────────────────────────────────────────────────────
+
+# ML classiques (baseline)
+scikit-learn>=1.5.0
+imbalanced-learn>=0.12.0     # SMOTE et rééchantillonnage pour classes déséquilibrées
+
+# Deep Learning / Transformers
+torch>=2.2.0                 # CPU par défaut ; installer torch+cu121 pour GPU CUDA
+transformers>=4.40.0         # CamemBERT, XLM-RoBERTa, etc.
+datasets>=2.19.0             # Chargement de datasets HuggingFace
+evaluate>=0.4.0              # Métriques standardisées (F1, accuracy, etc.)
+accelerate>=0.29.0           # Accélération entraînement multi-GPU/CPU
+
+# Traitement du texte
+langdetect>=1.0.9            # Détection automatique de langue
+# spacy>=3.7.0               # (optionnel) NER et parsing syntaxique
+
+# Recherche d'hyperparamètres
+optuna>=3.6.0                # Optimisation bayésienne des hyperparamètres
+
+# Explicabilité des modèles (optionnel)
+# shap>=0.45.0               # SHAP values pour interprétabilité
+# lime>=0.2.0                # LIME pour explication locale
+
+# Serialization modèles
+joblib>=1.4.0                # Alternative à pickle pour les pipelines sklearn

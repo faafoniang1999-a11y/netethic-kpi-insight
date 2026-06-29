@@ -1,0 +1,103 @@
+site_name: Netethic KPI Insight
+site_description: Pipeline ETL — Analyse de la visibilité des établissements scolaires sur les réseaux sociaux
+site_author: Axone Data
+copyright: "© 2026 Axone Data — Netethic KPI Insight"
+
+docs_dir: docs
+
+theme:
+  name: material
+  language: fr
+  logo: assets/logo.svg
+  favicon: assets/OIP.webp
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - scheme: default
+      primary: custom
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Basculer en mode sombre
+    - scheme: slate
+      primary: custom
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Basculer en mode clair
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.instant
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.sections
+    - toc.integrate
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+nav:
+  - Accueil: index.md
+  - Analyse:
+      - Visualisations KPI: dashboard.md
+      - Analyse: rapport_insights.md
+  - Technique:
+      - Architecture: architecture.md
+      - Pipeline ETL: pipeline_etl.md
+      - Configuration: configuration.md
+      - Dictionnaire de données: dictionnaire_donnees.md
+  - Dashboard: metabase.md
+  - WorkySafe NLP:
+      - Vue d'ensemble: nlp_workysafe.md
+      - Dashboard Metabase: metabase_workysafe_dashboard.md
+  - Orchestration:
+      - Scheduler Prefect: scheduler.md
+      - Monitoring: monitoring.md
+  - Documentation: documentation_complete.md
+
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/solid/building
+      link: https://axonedata.com
+      name: Axone Data
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      title: Sur cette page
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.smartsymbols

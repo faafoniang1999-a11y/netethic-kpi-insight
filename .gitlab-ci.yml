@@ -1,0 +1,9 @@
+include:
+  - project: kaisensdata/devops/cicd-templates
+    ref: feat/deploy-hybrid-k8s-swarm
+    file:
+      - templates/ci-to-swarm-kubernetes.yml
+      - addons/deploy-app-kubernetes.yml
+variables:
+  DEPLOY_NAMES: school-pipeline
+  DEPLOY_REPO_PATH : entities/dataforethic/netethic/deployments/client/web/netethic-kpi-insight

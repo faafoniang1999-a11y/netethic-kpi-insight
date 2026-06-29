@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables d'environnement — NE JAMAIS commiter
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Outputs
+output/
+
+# Modèles (binaires lourds — ne pas commiter)
+/models/
+workysafe/models/**
+!workysafe/models/**/.gitkeep
+
+# Données générées (cache HuggingFace + dataset traité)
+data/nlp/raw/
+data/nlp/processed/
+
+# MkDocs
+site/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
